@@ -3,10 +3,6 @@
 * [[Estilo|#Estilo]]
 * [[Codigo|#Codigo]]
 
-##Estructura
-
-##Estilo
-
 ##Codigo
 
 ```javascript
