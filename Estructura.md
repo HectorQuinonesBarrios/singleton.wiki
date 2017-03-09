@@ -1,6 +1,6 @@
 #Documentacion de Singleton
-* [[Estructura|#Estructura]]
-* [[Estilo|#Estilo]]
-* [[Codigo|#Codigo]]
+* [[Estructura|Estructura]]
+* [[Estilo|Estilo]]
+* [[Codigo|Codigo]]
 
 ##Estructura
